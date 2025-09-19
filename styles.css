@@ -1,0 +1,74 @@
+
+.body-page{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    background-color: gray;
+    }
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    background-color: gray;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    min-height: 50px;
+    background-color: yellowgreen;
+}
+
+   .logo{
+    height: 100px;
+    background-color: blue;
+   } 
+
+   .menu{
+    height: 100px;
+    background-color: red;
+   }
+
+   .left-section{
+    height: 500px;
+    background-color: green;
+   }
+
+   .right-section{
+    height: 500px;
+    background-color: yellow;
+   }
+
+  @media(min-width: 768px){
+   .header{
+    flex-direction: row;
+   }
+   
+   .main-content{
+    flex-direction: row;
+   }
+
+   .logo{
+    flex: 1;
+   }
+
+   .menu{
+    flex: 4;
+   }
+
+   .left-section{
+    flex: 1;
+   }
+
+   .right-section{
+    flex: 1;
+   }
+
+   .footer{
+    flex: 1;
+    flex-direction: row;
+   }
+  }
