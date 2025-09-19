@@ -15,6 +15,11 @@
     background-color: gray;
 }
 
+.first-section, .second-section{
+    display: flex;
+    flex-direction: column;
+}
+
 .footer{
     display: flex;
     flex-direction: column;
@@ -42,15 +47,26 @@
     background-color: yellow;
    }
 
+   .content-1{
+    height: 300px;
+    background-color: red;
+   }
+
+   .content-2{
+    height: 300px;
+    background-color: black;
+   }
+
+   .content-3{
+    height: 300px;
+    background-color: blue;
+   }
+
   @media(min-width: 768px){
-   .header{
+    .header, .first-section, .second-section{
     flex-direction: row;
    }
    
-   .main-content{
-    flex-direction: row;
-   }
-
    .logo{
     flex: 1;
    }
@@ -68,7 +84,10 @@
    }
 
    .footer{
-    flex: 1;
     flex-direction: row;
+   }
+
+   .content-1, .content-2, .content-3{
+    flex: 1;
    }
   }
